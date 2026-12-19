@@ -1,0 +1,6 @@
+docs
+shots
+design-backups
+.next-prod
+*.log
+.env*
